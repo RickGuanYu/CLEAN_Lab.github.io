@@ -18,7 +18,7 @@ members:
     duration: "2025.04–present"
     role: "Postdoctoral fellow"
     photo: /images/people/zhang-junhua.jpg
-    publications: [jets, diff, forced, cn]
+    publications: [zhang_2026cnf, jets, diff, forced, cn]
   - name: "Weiping YU"
     duration: "2025.09–present"
     role: "PhD student"
@@ -54,6 +54,11 @@ alumni:
     publications: [metal, temp, death]
 
 publications:
+  zhang_2026cnf:
+    title: "Phase-driven interference of dual-frequency forcing in nonlinear dynamics of a swirling lean-premixed flame"
+    url: "https://doi.org/10.1016/j.combustflame.2026.115465"
+    journal: "Combust. Flame"
+    year: 2026
   coupled:
     title: "Thermoacoustic instability in two acoustically coupled hydrogen-enriched combustors"
     url: "https://doi.org/10.1016/j.proci.2025.105914"
