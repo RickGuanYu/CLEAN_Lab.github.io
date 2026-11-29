@@ -1,4 +1,15 @@
 [
+ {
+    "title": "Phase-driven interference of dual-frequency forcing in nonlinear dynamics of a swirling lean-premixed flame",
+    "authors": "Junhua Zhang, Yuxin Lei, Yu Liao, Yu Guan",
+    "journal": "Combustion and Flame",
+    "year": 2027,
+    "summary": "Dual-frequency forcing can either amplify or suppress the primary heat release rate (HRR) oscillation of a swirling flame, depending on the secondary forcing frequency and amplitude. Dual-phase averaging and a coupled harmonic model show that comparable difference- and sum-frequency components keep the response nearly in phase at low frequencies, allowing the HRR contributions associated with flame-tip flapping and downstream-convecting wrinkling to interfere constructively during secondary-phase averaging. At higher frequencies, the flame filters the sum-frequency component, producing a continuous phase shift and destructive cancellation. The phase-resolved framework connects spectral interactions with spatial flame motion and provides a basis for interpreting nonlinear flame dynamics relevant to thermoacoustic control.",
+    "url": "https://doi.org/10.1016/j.combustflame.2026.115465",
+    "image": "/images/Article features/2027_Phase-driven interference of dual-frequency forcing in nonlinear dynamics of a swirling lean-premixed flame.png",
+    "image_alt": "Featured figure for Phase-driven interference of dual-frequency forcing",
+    "date": "2026-11"
+  },
   {
     "title": "Transition of the Global Mode in Coaxial Swirling Jets After Vortex Breakdown",
     "authors": "Junhua Zhang, Qiang An, Chuhan Wang, Jiaqi Wang, Jiaao Hao, Yu Guan",
