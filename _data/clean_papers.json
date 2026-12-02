@@ -1,5 +1,16 @@
 [
  {
+    "title": "Effect of acoustic forcing on the coupling-induced thermoacoustic responses of a hydrogen-enriched two-can combustion system",
+    "authors": "Yu Liao, Junhua Zhang, Yongseok Choi, Peijin Liu, Kyu Tae Kim, Yu Guan",
+    "journal": "International Journal of Hydrogen Energy",
+    "year": 2027,
+    "summary": "Acoustic forcing modifies the collective thermoacoustic dynamics of two coupled hydrogen-enriched combustors. Experiments comparing single-sided, double-sided in-phase, and double-sided anti-phase forcing show that inter-can acoustic coupling redistributes the imposed excitation, producing system-wide responses even under localized actuation. Detuned forcing suppresses coupling-induced oscillations, with greater suppression at higher hydrogen fractions. Double-sided in-phase forcing achieves the strongest reduction, decreasing the global pressure oscillation amplitude by up to 62% while requiring less than 0.4% of the combustor thermal power. The findings suggest that exploiting inter-can acoustic coupling could enable global instability suppression in multi-can systems using fewer actuators.",
+    "url": "https://doi.org/10.1016/j.ijhydene.2026.158894",
+    "image": "/images/Article features/2027_Effect of acoustic forcing on the coupling-induced thermoacoustic responses of a hydrogen-enriched two-can combustion system.png",
+    "image_alt": "Spectral analysis of thermoacoustic responses under single-sided forcing in a two-can combustor",
+    "date": "2026-12"
+  },
+ {
     "title": "Phase-driven interference of dual-frequency forcing in nonlinear dynamics of a swirling lean-premixed flame",
     "authors": "Junhua Zhang, Yuxin Lei, Yu Liao, Yu Guan",
     "journal": "Combustion and Flame",
