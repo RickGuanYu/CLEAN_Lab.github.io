@@ -41,7 +41,7 @@ alumni:
     role: "PhD graduated with Excellence"
     duration: "2023.02–2026.09"
     photo: /images/people/liao-yu.jpg
-    publications: [coupled, active, solid, low]
+    publications: [liao_2027ijhe, coupled, active, solid, low]
   - name: "Chenjun ZHAO"
     role: "MSc student"
     duration: "2024.09–2026.05"
@@ -54,6 +54,11 @@ alumni:
     publications: [metal, temp, death]
 
 publications:
+  liao_2027ijhe:
+    title: "Effect of acoustic forcing on the coupling-induced thermoacoustic responses of a hydrogen-enriched two-can combustion system"
+    url: "https://doi.org/10.1016/j.ijhydene.2026.158894"
+    journal: "Int. J. Hydrogen Energy"
+    year: 2026
   zhang_2026cnf:
     title: "Phase-driven interference of dual-frequency forcing in nonlinear dynamics of a swirling lean-premixed flame"
     url: "https://doi.org/10.1016/j.combustflame.2026.115465"
