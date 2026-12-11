@@ -1,5 +1,16 @@
 [
  {
+    "title": "A sampling-informed neural operator for cross-field reconstruction under sparse and irregular sampling in hydrogen-enriched syngas combustion diagnostics",
+    "authors": "Yi Yang, Junhua Zhang, Qiang An, Yu Guan",
+    "journal": "Energy",
+    "year": 2027,
+    "summary": "The authors develop a sampling-informed neural operator (SiCoNO) to reconstruct flame and three-component velocity fields from sparse OH measurements in hydrogen-enriched syngas combustion. The model maintains accurate reconstruction under irregular and degraded sampling, preserves key statistical and dynamical characteristics, and enables independent field queries within milliseconds. These capabilities support efficient combustion diagnostics and lay the foundation for future digital twins of hydrogen gas turbines.",
+    "url": "https://doi.org/10.1016/j.energy.2026.143357",
+    "image": "/images/Article features/2027_A sampling-informed neural operator for cross-field reconstruction under sparse and irregular sampling in hydrogen-enriched syngas combustion diagnostics.png",
+    "image_alt": "SiCoNO cross-field reconstruction under six sparse sampling and degradation scenarios",
+    "date": "2026-12"
+  },
+ {
     "title": "Effect of acoustic forcing on the coupling-induced thermoacoustic responses of a hydrogen-enriched two-can combustion system",
     "authors": "Yu Liao, Junhua Zhang, Yongseok Choi, Peijin Liu, Kyu Tae Kim, Yu Guan",
     "journal": "International Journal of Hydrogen Energy",
