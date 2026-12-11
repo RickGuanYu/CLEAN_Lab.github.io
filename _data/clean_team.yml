@@ -13,7 +13,7 @@ members:
     duration: "2024.05–present"
     role: "PhD student"
     photo: /images/people/yang-yi.jpg
-    publications: [yang]
+    publications: [yang_2027energy,yang]
   - name: "Junhua ZHANG"
     duration: "2025.04–present"
     role: "Postdoctoral fellow"
@@ -54,6 +54,11 @@ alumni:
     publications: [metal, temp, death]
 
 publications:
+  yang_2027energy:
+    title: "A sampling-informed neural operator for cross-field reconstruction under sparse and irregular sampling in hydrogen-enriched syngas combustion diagnostics"
+    url: "https://doi.org/10.1016/j.energy.2026.143357"
+    journal: "Energy"
+    year: 2026
   liao_2027ijhe:
     title: "Effect of acoustic forcing on the coupling-induced thermoacoustic responses of a hydrogen-enriched two-can combustion system"
     url: "https://doi.org/10.1016/j.ijhydene.2026.158894"
