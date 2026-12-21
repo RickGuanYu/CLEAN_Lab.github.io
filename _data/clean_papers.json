@@ -1,5 +1,16 @@
 [
  {
+  "title": "Effect of Inlet Density Ratios on Helical Mode in Coaxial Swirling Flows",
+  "authors": "Junhua Zhang, Qiang An, Yu Guan",
+  "journal": "AIAA Journal",
+  "year": 2027,
+  "summary": "Increasing or decreasing the outer-to-inner density ratio away from unity stabilizes the helical global mode in a non-reacting coaxial swirling flow, with stronger stabilization when the inner jet is lighter. At equal inlet densities, azimuthal velocity feedback in the wake downstream of the lip sustains the mode. Global linear stability analysis identifies two mechanisms that reduce its growth rate. A lighter inner jet reduces the mean azimuthal velocity in the wavemaker region, weakening the feedback and increasing the damping associated with mean-flow convection of velocity perturbations. When the outer jet is lighter, stabilization arises primarily from mean-flow convection of thermodynamically coupled density and temperature perturbations.",
+  "url": "https://arc.aiaa.org/doi/abs/10.2514/1.J067641",
+  "image": "/images/Article features/2026_Effect of Inlet Density Ratios on Helical Mode in Coaxial Swirling Flows.png",
+  "image_alt": "Effect of the outer-to-inner inlet density ratio on the helical mode in coaxial swirling flows",
+  "date": "2026-12"
+},
+ {
     "title": "A sampling-informed neural operator for cross-field reconstruction under sparse and irregular sampling in hydrogen-enriched syngas combustion diagnostics",
     "authors": "Yi Yang, Junhua Zhang, Qiang An, Yu Guan",
     "journal": "Energy",
