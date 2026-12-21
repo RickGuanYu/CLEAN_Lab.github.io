@@ -23,10 +23,6 @@ members:
     duration: "2025.09–present"
     role: "PhD student"
     photo: /images/people/yu-weiping.jpg
-  - name: "Zundi LIU"
-    duration: "2026.03–present"
-    role: "Postdoctoral fellow"
-    photo: /images/people/liu-zundi.jpg
   - name: "Weiyuan LIANG"
     duration: "2026.09–present"
     role: "PhD student"
@@ -37,6 +33,10 @@ members:
     photo: /images/people/wang-duxing.jpg
 
 alumni:
+  - name: "Zundi LIU"
+    role: "Postdoctoral fellow"
+    duration: "2026.03–2026.12"
+    photo: /images/people/liu-zundi.jpg
   - name: "Yu LIAO"
     role: "PhD graduated with Excellence"
     duration: "2023.02–2026.09"
