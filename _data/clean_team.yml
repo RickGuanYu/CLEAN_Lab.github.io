@@ -57,7 +57,7 @@ publications:
   zhang_2026aiaaj:
     title: "Effect of Inlet Density Ratios on Helical Mode in Coaxial Swirling Flows"
     url: "https://arc.aiaa.org/doi/abs/10.2514/1.J067641"
-    journal: "AIAA Journal"
+    journal: "AIAA J."
     year: 2026
   yang_2027energy:
     title: "A sampling-informed neural operator for cross-field reconstruction under sparse and irregular sampling in hydrogen-enriched syngas combustion diagnostics"
